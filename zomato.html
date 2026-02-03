@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zomato Strategy Case Study | Management Consulting Portfolio</title>
+    <style>
+        :root {
+            --zomato-red: #CB202D;
+            --deep-navy: #1C252E;
+            --accent-gold: #FFB800;
+            --bg-gray: #F4F7F6;
+            --border-gray: #D1D5DB;
+            --consultancy-text: #374151;
+        }
+
+        @page { size: A4; margin: 0; }
+        
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: #525659;
+            margin: 0;
+            padding: 40px 0;
+            color: var(--consultancy-text);
+        }
+
+        /* Slide/Page Container */
+        .page {
+            background: white;
+            width: 1100px; /* Landscape-oriented for professional deck feel */
+            min-height: 750px;
+            margin: 0 auto 40px auto;
+            padding: 40px 60px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            position: relative;
+            box-sizing: border-box;
+            overflow: hidden;
+        }
+
+        /* Professional Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            border-bottom: 2px solid var(--zomato-red);
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+
+        .title-block h1 {
+            font-size: 24px;
+            color: var(--deep-navy);
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .author-tag {
+            font-size: 14px;
+            font-weight: bold;
+            color: var(--zomato-red);
+        }
+
+        /* Executive Summary Callout */
+        .executive-insight {
+            background: var(--bg-gray);
+            border-left: 6px solid var(--zomato-red);
+            padding: 20px;
+            margin-bottom: 30px;
+            display: flex;
+            gap: 20px;
+        }
+
+        .insight-icon { font-size: 30px; }
+        .insight-text { font-size: 15px; font-style: italic; line-height: 1.5; }
+
+        /* Structural Grid */
+        .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; }
+        .grid-2 { display: grid; grid-template-columns: 1.5fr 1fr; gap: 30px; }
+
+        h2 {
+            font-size: 18px;
+            background: var(--deep-navy);
+            color: white;
+            padding: 8px 15px;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        /* "Graphics" - Visual Charts using CSS */
+        .chart-container {
+            border: 1px solid var(--border-gray);
+            padding: 15px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+        }
+
+        .chart-title { font-weight: bold; font-size: 13px; margin-bottom: 10px; text-align: center; }
+
+        .bar-chart-mock { display: flex; align-items: flex-end; height: 100px; gap: 10px; justify-content: center; }
+        .bar { background: var(--zomato-red); width: 30px; position: relative; }
+        .bar::after { content: attr(data-label); position: absolute; bottom: -20px; left: 0; font-size: 10px; width: 100%; text-align: center; color: #666; }
+        .bar::before { content: attr(data-value); position: absolute; top: -18px; left: 0; font-size: 10px; font-weight: bold; width: 100%; text-align: center; }
+
+        .donut-chart-box { display: flex; align-items: center; gap: 15px; }
+        .donut { 
+            width: 60px; height: 60px; border-radius: 50%; 
+            background: conic-gradient(var(--zomato-red) 58%, #ddd 0); 
+        }
+
+        /* Strategy Boxes */
+        .pill-container { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+        .pill { background: #eee; padding: 4px 10px; border-radius: 12px; font-size: 11px; font-weight: bold; }
+
+        /* Tables */
+        table { width: 100%; border-collapse: collapse; font-size: 12px; margin-top: 10px; }
+        th { background: #F3F4F6; text-align: left; padding: 10px; border-bottom: 2px solid var(--border-gray); }
+        td { padding: 10px; border-bottom: 1px solid #eee; }
+        .highlight-row { background: #FFF5F5; font-weight: bold; }
+
+        .footer-logo { position: absolute; bottom: 30px; right: 60px; text-align: right; }
+        .page-num { position: absolute; bottom: 30px; left: 60px; font-size: 12px; color: #999; }
+
+        @media print {
+            body { background: white; padding: 0; }
+            .page { box-shadow: none; margin: 0; page-break-after: always; width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page">
+        <header>
+            <div class="title-block">
+                <h1>Zomato: Path to Profitability & Ecosystem Dominance</h1>
+                <div class="author-tag">Case Prepared by: Aviral Pathak | Management Consulting Candidate</div>
+            </div>
+            <div style="text-align: right;">
+                <div style="font-weight: bold; font-size: 18px; color: var(--zomato-red);">CONFIDENTIAL</div>
+                <div style="font-size: 12px;">Strategic Review FY2025-26</div>
+            </div>
+        </header>
+
+        <div class="executive-insight">
+            <div class="insight-icon">💡</div>
+            <div class="insight-text">
+                <strong>Executive Summary:</strong> Zomato has successfully transitioned from a high-burn startup to a cash-generative "Super App" ecosystem. Key drivers include a <strong>58% market share</strong> in food delivery and the hyper-growth of <strong>Blinkit (109% CAGR)</strong>. With ₹18,824 Cr in cash reserves, the focus shifts from survival to aggressive horizontal expansion and margin optimization.
+            </div>
+        </div>
+
+        <div class="grid-2">
+            <div>
+                <h2>I. Business Vertical Performance</h2>
+                <div class="grid-3">
+                    <div class="chart-container">
+                        <div class="donut-chart-box">
+                            <div class="donut"></div>
+                            <div>
+                                <div style="font-size: 18px; font-weight: bold;">58%</div>
+                                <div style="font-size: 10px;">Food Delivery Share</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chart-container">
+                        <div class="donut-chart-box">
+                            <div class="donut" style="background: conic-gradient(var(--zomato-red) 46%, #ddd 0);"></div>
+                            <div>
+                                <div style="font-size: 18px; font-weight: bold;">46%</div>
+                                <div style="font-size: 10px;">Quick Commerce Share</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chart-container">
+                        <div style="font-size: 18px; font-weight: bold; color: var(--zomato-red);">142%</div>
+                        <div style="font-size: 10px;">"Going-Out" YoY Growth</div>
+                    </div>
+                </div>
+
+                <table style="margin-top: 20px;">
+                    <thead>
+                        <tr>
+                            <th>Metric (Consolidated)</th>
+                            <th>FY23</th>
+                            <th>FY24</th>
+                            <th>FY25 (E)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Adj. Revenue (Cr)</td>
+                            <td>8,693</td>
+                            <td>13,545</td>
+                            <td class="highlight-row">21,581</td>
+                        </tr>
+                        <tr>
+                            <td>Adj. EBITDA (Cr)</td>
+                            <td>(783)</td>
+                            <td>372</td>
+                            <td class="highlight-row">1,079</td>
+                        </tr>
+                        <tr>
+                            <td>B2C GOV (Cr)</td>
+                            <td>32,308</td>
+                            <td>47,918</td>
+                            <td>74,715</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div>
+                <h2>II. Strategic Leverage: Blinkit</h2>
+                <div class="chart-container">
+                    <div class="chart-title">Dark Store Expansion (Target: 2,000)</div>
+                    <div class="bar-chart-mock">
+                        <div class="bar" style="height: 30px;" data-label="FY23" data-value="400"></div>
+                        <div class="bar" style="height: 60px;" data-label="FY24" data-value="1,301"></div>
+                        <div class="bar" style="height: 90px; background: #333;" data-label="FY25" data-value="2,000"></div>
+                    </div>
+                    <p style="font-size: 11px; margin-top: 25px; color: #555;">
+                        <strong>Profitability Logic:</strong> Increased density per sq. km allows for lower last-mile costs and higher vehicle utilization across food and grocery.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="page-num">Strategic Analysis | Page 01</div>
+        <div class="footer-logo">
+            <span style="font-size: 10px; color: #999;">ANALYSIS BY</span><br>
+            <strong>AVIRAL PATHAK</strong>
+        </div>
+    </div>
+
+    <div class="page">
+        <h2>III. Competitive Benchmarking: Zomato vs. Swiggy</h2>
+        <p style="font-size: 13px; margin-bottom: 20px;">Zomato maintains a superior capital efficiency profile and market cap lead of ~3.5x over its primary competitor.</p>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 25%;">Strategic Dimension</th>
+                    <th style="width: 35%;">Zomato (Blinkit)</th>
+                    <th style="width: 35%;">Swiggy (Instamart)</th>
+                    <th style="width: 5%;">Delta</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>EBITDA Profile</strong></td>
+                    <td>Positive (sustainable trajectory)</td>
+                    <td>High Burn (>₹3,000 Cr Loss)</td>
+                    <td style="color: green; font-weight: bold;">↑</td>
+                </tr>
+                <tr>
+                    <td><strong>Quick Commerce</strong></td>
+                    <td>Market Leader (46% Share)</td>
+                    <td>Trailing (25% Share)</td>
+                    <td style="color: green; font-weight: bold;">↑</td>
+                </tr>
+                <tr>
+                    <td><strong>Brand Equity</strong></td>
+                    <td>High (Meme-marketing, Social-first)</td>
+                    <td>Functional/Utility-focused</td>
+                    <td style="color: green; font-weight: bold;">↑</td>
+                </tr>
+                <tr>
+                    <td><strong>Monthly Active Users</strong></td>
+                    <td>24.1 Million</td>
+                    <td>21.6 Million</td>
+                    <td>-</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="grid-2" style="margin-top: 40px;">
+            <div>
+                <h2>IV. Operational Moat (The Tech Stack)</h2>
+                <div style="display: flex; gap: 15px;">
+                    <div style="flex: 1; border: 1px solid #ddd; padding: 10px;">
+                        <div style="font-weight: bold; border-bottom: 2px solid var(--zomato-red); margin-bottom: 5px;">Predictive AI</div>
+                        <div style="font-size: 11px;">Demand forecasting reduces food waste and optimizes rider placement 15 mins before orders peak.</div>
+                    </div>
+                    <div style="flex: 1; border: 1px solid #ddd; padding: 10px;">
+                        <div style="font-weight: bold; border-bottom: 2px solid var(--zomato-red); margin-bottom: 5px;">Smart Picking</div>
+                        <div style="font-size: 11px;">Proprietary dark store mapping allows 2-minute order fulfillment (item-to-bag).</div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h2>V. ESG & Sustainability</h2>
+                <div class="pill-container">
+                    <div class="pill">Net Zero 2033</div>
+                    <div class="pill">100% EV by 2030</div>
+                    <div class="pill">30k MT Plastic Neutral</div>
+                    <div class="pill">Feeding India (190M Meals)</div>
+                </div>
+            </div>
+        </div>
+
+        <div style="margin-top: 40px; border-top: 1px solid #eee; padding-top: 20px;">
+            <h2>VI. Management Recommendations</h2>
+            <ul style="font-size: 13px; line-height: 1.8;">
+                <li><strong>Aggressive Dark Store Frontloading:</strong> Prioritize land-grab in Tier II cities for Blinkit to lock out competitors.</li>
+                <li><strong>Ad-Tech Monetization:</strong> Leverage high-intent user data to increase take-rates through hyper-local sponsored listings.</li>
+                <li><strong>District Platform Synergy:</strong> Cross-sell dining-out experiences to the food delivery subscriber base to increase LTV (Lifetime Value).</li>
+            </ul>
+        </div>
+
+        <div class="page-num">Strategic Analysis | Page 02</div>
+    </div>
+
+</body>
+</html>
