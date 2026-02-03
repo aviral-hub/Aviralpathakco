@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aviral Pathak | Strategy & Consulting Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-navy: #0A1A3C;   /* Professional Deep Navy */
+            --accent-blue: #143A75;    /* Trust-based Royal Blue */
+            --light-blue: #BFD8FF;     /* Highlight Blue */
+            --text-dark: #1F2937;      /* High-contrast grey-black */
+            --bg-neutral: #F9FAFB;     /* Clean background */
+            --zomato-red: #E23744;     /* For specific case study highlights */
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background-color: var(--bg-neutral); color: var(--text-dark); line-height: 1.6; }
+
+        /* Navigation */
+        nav { padding: 20px 10%; display: flex; justify-content: space-between; align-items: center; background: #fff; position: sticky; top: 0; z-index: 1000; border-bottom: 1px solid #eee; }
+        .logo { font-weight: 800; font-size: 1.2rem; color: var(--primary-navy); text-transform: uppercase; letter-spacing: 2px; }
+        .nav-links { list-style: none; display: flex; gap: 30px; }
+        .nav-links a { text-decoration: none; color: var(--text-dark); font-weight: 500; font-size: 0.9rem; transition: 0.3s; }
+        .nav-links a:hover { color: var(--accent-blue); }
+
+        /* Hero Section */
+        .hero { padding: 100px 10%; background: linear-gradient(135deg, var(--primary-navy) 0%, #1a2a4a 100%); color: white; }
+        .hero h1 { font-size: 3.5rem; line-height: 1.1; margin-bottom: 20px; }
+        .hero p { font-size: 1.2rem; color: var(--light-blue); max-width: 600px; margin-bottom: 30px; }
+        .cta-btn { padding: 12px 25px; background: var(--light-blue); color: var(--primary-navy); text-decoration: none; font-weight: 700; border-radius: 4px; display: inline-block; transition: 0.3s; }
+        .cta-btn:hover { background: #fff; transform: translateY(-2px); }
+
+        /* Case Studies Grid */
+        .section { padding: 80px 10%; }
+        .section-title { font-size: 2rem; color: var(--primary-navy); margin-bottom: 40px; position: relative; }
+        .section-title::after { content: ''; display: block; width: 60px; height: 4px; background: var(--accent-blue); margin-top: 10px; }
+
+        .case-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px; }
+        .case-card { background: #fff; padding: 40px; border: 1px solid #e5e7eb; border-radius: 8px; transition: 0.3s; }
+        .case-card:hover { transform: scale(1.02); box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        .metric { font-size: 2.5rem; font-weight: 800; color: var(--accent-blue); display: block; margin-bottom: 10px; }
+        .case-card h3 { margin-bottom: 15px; color: var(--primary-navy); }
+        .tags { display: flex; gap: 10px; margin-top: 20px; }
+        .tag { font-size: 0.75rem; background: var(--bg-neutral); padding: 5px 12px; border-radius: 20px; font-weight: 600; text-transform: uppercase; color: #666; }
+
+        /* Footer */
+        footer { padding: 40px 10%; background: #fff; border-top: 1px solid #eee; text-align: center; }
+        .footer-links { margin-bottom: 20px; }
+        .footer-links a { margin: 0 15px; color: #666; text-decoration: none; font-size: 0.9rem; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Aviral Pathak</div>
+        <ul class="nav-links">
+            <li><a href="#work">Case Studies</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="mailto:aviralpathak6@gmail.com">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Strategy Meets <br>Structure.</h1>
+        <p>B.Tech Information Technology student specializing in business strategy, data-driven growth, and MECE-based problem solving.</p>
+        <a href="#work" class="cta-btn">View Strategic Engagements</a>
+    </header>
+
+    <section class="section" id="work">
+        <h2 class="section-title">Selected Case Studies</h2>
+        <div class="case-grid">
+            <div class="case-card">
+                <span class="metric">₹351Cr</span>
+                <h3>Zomato: Path to Profitability</h3>
+                <p>Analyzing the transition from high cash-burn to India's dominant multi-vertical food tech ecosystem.</p>
+                <div class="tags">
+                    <span class="tag">Market Analysis</span>
+                    <span class="tag">Profitability</span>
+                </div>
+            </div>
+
+            <div class="case-card">
+                <span class="metric">35% ↑</span>
+                <h3>IEEE Marketing Strategy</h3>
+                <p>Scaling event engagement through cross-functional leadership of a 50+ member operations team.</p>
+                <div class="tags">
+                    <span class="tag">Operations</span>
+                    <span class="tag">Growth</span>
+                </div>
+            </div>
+
+            <div class="case-card">
+                <span class="metric">10k+</span>
+                <h3>Community Building</h3>
+                <p>Organic brand storytelling and audience development via podcasting and strategic content publishing.</p>
+                <div class="tags">
+                    <span class="tag">Branding</span>
+                    <span class="tag">Leadership</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="skills" style="background: #fff;">
+        <h2 class="section-title">Consultancy Toolstack</h2>
+        <div class="case-grid">
+            <div style="padding: 20px; border-left: 3px solid var(--accent-blue);">
+                <strong>Strategic Thinking</strong>
+                <p>MECE Principle, Market Analysis, Growth Strategy</p>
+            </div>
+            <div style="padding: 20px; border-left: 3px solid var(--accent-blue);">
+                <strong>Analytical Tools</strong>
+                <p>Excel Dashboards, Power BI, SQL, Data Visualization</p>
+            </div>
+            <div style="padding: 20px; border-left: 3px solid var(--accent-blue);">
+                <strong>Communication</strong>
+                <p>Executive Presentations, Stakeholder Management, B2B Sales</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-links">
+            <a href="#">LinkedIn</a>
+            <a href="#">Email</a>
+            <a href="#">Portfolio PDF</a>
+        </div>
+        <p style="font-size: 0.8rem; color: #999;">© 2026 Aviral Pathak | Designed for Excellence.</p>
+    </footer>
+
+</body>
+</html>
